@@ -1,3 +1,5 @@
+
+
 # 编译实践 - PL/0编译系统说明文档
 
 ### 文件说明
@@ -76,7 +78,7 @@
 |constdeclaration|                    常量定义处理|
 |vardeclaration  |                    变量定义处理|
 |statement       |                语句部分分析处理|
-|expressison     |                  表达式分析处理|
+|expression      |                  表达式分析处理|
 |term            |                      项分析处理|
 |factor          |                    因子分析处理|
 |condition       |                    条件分析处理|
